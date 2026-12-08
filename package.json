@@ -7,7 +7,7 @@
 		"postinstall": "pnpm cf-typegen"
 	},
 	"dependencies": {
-		"hono": "^4.7.10"
+		"hono": "^5.0.0"
 	},
 	"devDependencies": {
 		"wrangler": "^4.16.1"
